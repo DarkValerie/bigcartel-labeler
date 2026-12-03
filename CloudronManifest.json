@@ -1,0 +1,22 @@
+{
+  "id": "org.ancomfed.bigcartellabeller",
+  "version": "0.1.0",
+  "upstreamVersion": "0.1.0",
+  "minBoxVersion": "9.1.0",
+  "title": "Big Cartel Labeller",
+  "author": "Valerie Vale",
+  "description": "file://DESCRIPTION.md",
+  "tagline": "Create Picket Line labels from Big Cartel subscriptions",
+  "icon": "file://assets/icon.png",
+  "healthCheckPath": "/healthz",
+  "httpPort": 3000,
+  "tags": [
+    "bigcartel"
+  ],
+  "changelog": "file://CHANGELOG",
+  "postInstallMessage": "file://POSTINSTALL.md",
+  "addons": {
+    "proxyAuth": {}
+  },
+  "manifestVersion": 2
+}
