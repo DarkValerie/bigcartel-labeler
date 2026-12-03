@@ -26,7 +26,11 @@
                 "documentationUrl": "https://github.com/DarkValerie/bigcartel-labeler",
                 "dockerImage": "ghcr.io/darkvalerie/bigcartel-labeler:0.1.0",
                 "packagerName": "Valerie Vale",
-                "packagerUrl": "https://github.com/DarkValerie"
+                "packagerUrl": "https://github.com/DarkValerie",
+                "author": "Valerie Vale",
+                "mediaLinks": [
+                    "https://raw.githubusercontent.com/DarkValerie/bigcartel-labeler/main/assets/icon.png"
+                ]
             },
             "creationDate": "Thu, 03 Dec 2026 15:00:00 GMT",
             "ts": "Thu, 03 Dec 2026 15:00:00 GMT",
