@@ -1,0 +1,35 @@
+{
+    "stable": true,
+    "versions": {
+        "0.1.0": {
+            "manifest": {
+                "id": "org.ancomfed.bigcartellabeller",
+                "version": "0.1.0",
+                "upstreamVersion": "0.1.0",
+                "minBoxVersion": "9.1.0",
+                "title": "Big Cartel Labeller",
+                "author": "Valerie Vale",
+                "description": "## About\n\nReads orders from a Big Cartel shop and makes printable shipping labels (Avery L7163, 14 per A4 sheet), a preview table and a CSV for:\n\n* monthly subscribers paying $5 or more (Big Cartel Subscriptions), with a paid order since the start date\n* gift subscriptions ($60 or $120 one-off), for 12 months from the date they were paid\n\nDonations, merchandise and monthly amounts under $5 are left out.\n",
+                "tagline": "Create Picket Line labels from Big Cartel subscriptions",
+                "healthCheckPath": "/healthz",
+                "httpPort": 3000,
+                "tags": [
+                    "bigcartel"
+                ],
+                "changelog": "* Labels, preview and CSV from Big Cartel monthly subscriptions ($5 and up) and 12-month gift subscriptions\n",
+                "postInstallMessage": "# Post Installation\n\n## Set the Environment Variables\n\nSet your Big Cartel shop subdomain and password, used for the Big Cartel API:\n\n```bash\nexport LABELLER_APP_ID=000-aaa # from the Cloudron web interface\nnpx cloudron env set --app $LABELLER_APP_ID BIGCARTEL_SUBDOMAIN=ancomfed BIGCARTEL_PASSWORD=...\n```\n\nOptional settings:\n\n* `BIGCARTEL_GIFT_PRODUCT_IDS`: comma-separated Big Cartel product IDs for gift subscriptions. If unset, any product with \"Gift Subscription\" in its name counts.\n* `BIGCARTEL_MIN_MONTHLY`: smallest monthly amount that gets a posted copy, default `5`.\n",
+                "addons": {
+                    "proxyAuth": {}
+                },
+                "manifestVersion": 2,
+                "iconUrl": "https://raw.githubusercontent.com/DarkValerie/bigcartel-labeler/main/assets/icon.png",
+                "website": "https://github.com/DarkValerie/bigcartel-labeler",
+                "documentationUrl": "https://github.com/DarkValerie/bigcartel-labeler",
+                "dockerImage": "ghcr.io/darkvalerie/bigcartel-labeler:0.1.0"
+            },
+            "creationDate": "Thu, 03 Dec 2026 15:00:00 GMT",
+            "ts": "Thu, 03 Dec 2026 15:00:00 GMT",
+            "publishState": "published"
+        }
+    }
+}
